@@ -1,15 +1,15 @@
 ---
 title: 欢迎来到一秋小镇
-description: 纯粹生电·硬核红石·极致流畅 — 一秋小镇 Minecraft 服务器 Wiki
+description: 纯粹生电·硬核红石·全线路直连 — 一秋小镇 Minecraft 26.3 服务器 Wiki
 template: splash
 hero:
-  tagline: 纯粹生电 · 硬核红石 · 极致流畅
+  tagline: 纯粹生电 · 硬核红石 · 全线路直连
   actions:
     - text: 快速开始
       link: /guide/getting-started/
       icon: right-arrow
       variant: primary
-    - text: 加入服务器
+    - text: 直连加入服务器
       link: /guide/join/
       icon: right-arrow
       variant: secondary
@@ -35,25 +35,23 @@ import banner from '../../assets/banner.svg';
 | 项目 | 信息 |
 |------|------|
 | 服务器名称 | 一秋小镇 |
-| 核心引擎 | Lophine（Folia 多线程分支） |
-| Java 版支持 | 1.7 ~ 26.2 |
-| 基岩版支持 | 是（Geyser 互通） |
-| 主要玩法 | 原版生存 / 红石生电 |
-| 服务器地址 | `mysv.dpdns.org`（默认端口） |
-| 备用地址 | `frp-oak.com:58016` |
-| 基岩版地址 1 | `be.mysv.dpdns.org:19131` |
-| 基岩版地址 2 | `cn-hk2.mfrp.space:30836` |
-| 基岩版地址 3 | `frp-top.com:22512` |
-| IPv6 地址 | `ipv6.mysv.dpdns.org:19132` |
-| 世界地图 | [SquareMap](http://cn-hk2.mfrp.space:43545) |
+| 核心引擎 | Lecithin 26.3（Folia / Lophine 多线程分支） |
+| Java 版支持 | 推荐 **26.3**（通过 ViaVersion / ViaBackwards 向下兼容主流版本） |
+| 基岩版支持 | 是（Geyser 2.13.0，支持 **26.40–26.71**，同名共享存档） |
+| 网络接入 | **公网直连（已全面告别 FRP 内网穿透）** |
+| Java 直连地址 | `mysv.dpdns.org`（默认端口 25565，SRV 直连） |
+| Java IPv4 直连备用 | `ipv4.mysv.dpdns.org:25565` |
+| 基岩版 IPv4 直连 | `ipv4.mysv.dpdns.org`（端口 `19132`） |
+| 基岩版 IPv6 直连 | `be.mysv.dpdns.org`（端口 `19132`） |
+| 世界地图（直连） | [SquareMap 实时在线地图](http://ipv4.mysv.dpdns.org:8080) |
 | QQ 群 | [194636275](https://qm.qq.com/q/5BaZIV1ipi) |
 
 ## 为什么选择一秋小镇？
 
-**技术底子硬** — Folia 多线程 + 协议层全兼容，拒绝卡顿与版本冲突，即使在大型红石机械或百人同屏场景下，服务器时钟依然稳定在 20.0 TPS。全版本协议自动适配，无论你使用 Java 1.7 的老客户端还是最新的 26.2 版本，亦或是基岩版手机端，都能获得一致的游戏体验。
+**全线路公网直连** — 服务器与 SquareMap 实时世界地图均已切换为公网直连，彻底告别旧版 FRP 转发瓶颈与断流，延迟更低、大流量区块加载更稳。
 
-**生电氛围纯** — 没有魔改合成表干扰你的红石设计，没有强制付费破坏游戏平衡，所有插件均服务于生存便利，绝不喧宾夺主。服务器鼓励玩家协作搭建自动化工厂、物品分类仓储、远程运输网络，打造属于自己的工业帝国。
+**技术底子硬** — Lecithin 26.3 多线程内核 + 原生低开销反矿透，拒绝卡顿与版本冲突。完整保留原版红石、无头活塞、假人挂机与生电农场机制，同时通过无玩家自动休眠实现 24 小时稳定常开。
 
-**社区友善** — 插件功能"用完即走"，不干扰核心生存体验，新手老手皆可融入。完善的领地保护、反作弊系统和账户安全机制，让每一位玩家都能安心享受游戏乐趣。
+**生电与休闲兼顾** — 既没有魔改合成表破坏原版生电设计，又配备了 **全球拍卖行 (`/ah`)、安全面对面交易 (`/trade`)、便携潜影盒、钓鱼大赛 (`/emf`)、坐躺爬行 (`/sit` / `/lay` / `/crawl`)** 与 **每日/在线奖励 (`/rewards`)**，硬核建造与日常摸鱼两不误。
 
-**持续更新** — 服务器持续迭代更新，AutoViaUpdater 自动升级协议库，GeyserUpdater 保持基岩版互通最新，玩法由玩家定义——我们只提供最稳定的舞台。
+**社区友善安全** — 输入 `/menu`（或 `/cd`）即可一站式使用所有功能；Java 与基岩版使用相同游戏名即可共享同一存档进度，配合 `Dominion` 领地保护、`GrimAC` 反作弊与 `BotSentinel` 防压测，安心养老。
